@@ -1,0 +1,11 @@
+measure,result,ci_low,ci_high
+"Pixel F1, threshold 0.5",0.6407,0.586,0.691
+"Pixel F1, threshold chosen on validation (0.51)",0.6399,0.586,0.691
+"Pixel IoU, threshold 0.5",0.5482,0.492,0.602
+Pixel AUC,0.9295,0.91,0.948
+Image AUC,0.8007,0.755,0.844
+Spliced images labelled forged,92.0,,
+Authentic images labelled forged,60.0,,
+"Pixel F1, pasted area Under 1% (n=11)",0.686,,
+"Pixel F1, pasted area 1-10% (n=69)",0.624,,
+"Pixel F1, pasted area 10% or more (n=65)",0.651,,

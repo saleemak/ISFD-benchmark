@@ -1,0 +1,20 @@
+{
+  "title": "ISFD benchmark: code and results for the Image Splicing Forgery Dataset",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "K, Saleema",
+      "affiliation": "University of Calicut; MES Keveeyam College, Valanchery",
+      "orcid": "0009-0003-2217-0799"
+    }
+  ],
+  "keywords": [
+    "image splicing",
+    "image forensics",
+    "forgery localization",
+    "benchmark"
+  ],
+  "description": "Training, evaluation and figure code, result tables and per-image scores for the ISFD image splicing benchmark. The dataset itself is a separate record."
+}

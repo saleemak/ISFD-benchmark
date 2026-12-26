@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or the ISFD dataset, please cite them."
+title: "ISFD benchmark: code and results for the Image Splicing Forgery Dataset"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/saleemak/ISFD-benchmark"
+authors:
+  - family-names: "K"
+    given-names: "Saleema"
+    orcid: "https://orcid.org/0009-0003-2217-0799"
+    affiliation: "University of Calicut; MES Keveeyam College, Valanchery"
