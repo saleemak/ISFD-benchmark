@@ -2,8 +2,9 @@
 
 Code and results for the paper on ISFD, the Image Splicing Forgery Dataset. This repository holds no dataset images except the few shown in `figures/`.
 
-- Dataset: [ADD ZENODO DOI]
-- Paper: [ADD REFERENCE WHEN AVAILABLE]
+- Spliced images, masks and metadata (public): https://doi.org/10.5281/zenodo.25659740
+- Authentic images (on request): https://doi.org/10.5281/zenodo.25659801
+- Paper: reference to be added after publication
 
 ## Results on the ISFD test set
 
@@ -23,7 +24,7 @@ Python 3.12. The results were made on an Apple M5 MacBook Air with PyTorch's MPS
 
 ```
 pip install -r requirements.txt
-export ISFD_DIR=/path/to/ISFD        # the unzipped dataset folder
+export ISFD_DIR=/path/to/ISFD        # folder with both dataset zips unzipped into it
 export ISFD_OUT=/path/to/output      # weights, scores and log are written here
 ```
 
@@ -48,4 +49,4 @@ TruFor and PSCC-Net are not included. Get their code and weights from their auth
 
 ## Licence
 
-The code is under the MIT licence. The images in `figures/` and the dataset are under the ISFD Research Licence (non-commercial academic research and teaching).
+The code is under the MIT licence. The spliced images, masks and metadata are under CC BY-NC 4.0. The authentic images are under the ISFD Research Licence (non-commercial academic research and teaching). The images in `figures/` are for viewing only.
