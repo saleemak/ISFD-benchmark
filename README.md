@@ -6,6 +6,8 @@ Code and results for the paper on ISFD, the Image Splicing Forgery Dataset. This
 - Authentic images (on request): https://doi.org/10.5281/zenodo.25659801
 - Paper: reference to be added after publication
 
+![Examples from ISFD](figures/ISFD_examples.png)
+
 ## Results on the ISFD test set
 
 | Detector | Trained on ISFD | Pixel F1 | Image AUC |
